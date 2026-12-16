@@ -39,7 +39,7 @@ jobs:
       - name: Install Flutter (for Flet APK build)
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: "3.22.0"
+          flutter-version: "3.47.9"
           channel: "stable"
 
       - name: Install Python dependencies
@@ -49,7 +49,7 @@ jobs:
 
       - name: Build APK with Flet
         run: |
-          flet build apk -v
+          flet build apk -v --yes
         env:
           FETL_BUILD_VERBOSE: "1"
 
