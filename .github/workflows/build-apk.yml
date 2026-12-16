@@ -49,7 +49,7 @@ jobs:
 
       - name: Build APK with Flet
         run: |
-          flet build apk -v --yes
+          flet build apk -v --yes --module-name posobiya_app
         env:
           FETL_BUILD_VERBOSE: "1"
 
