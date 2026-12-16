@@ -53,7 +53,7 @@ jobs:
 
       - name: Build APK with Flet
         run: |
-          flet build apk -v --yes --module-name posobiya_app
+          flet build apk -v --yes --module-name posobiya_app --skip-flutter-doctor
         env:
           FETL_BUILD_VERBOSE: "1"
 
