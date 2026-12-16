@@ -1,6 +1,6 @@
 # Posobiya Mobile App — зависимости
-pytesseract>=0.3.10
-pillow>=10.0.0
-pymupdf>=1.23.0
-pdfplumber>=0.10.0
-python-dateutil>=2.8.0
+pytesseract==0.3.10
+pillow==10.0.0
+pymupdf==1.23.0
+pdfplumber==0.10.0
+python-dateutil==2.8.0
