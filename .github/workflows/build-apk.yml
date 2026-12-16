@@ -47,6 +47,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install flet
 
+      - name: Accept Android licenses
+        run: |
+          yes | flutter doctor --android-licenses
+
       - name: Build APK with Flet
         run: |
           flet build apk -v --yes --module-name posobiya_app
